@@ -52,5 +52,12 @@
     "vitest": "^5.0.5"
   },
   "packageManager": "yarn@4.18.1",
-  "license": "AGPL-3.0-or-later"
+  "license": "AGPL-3.0-or-later",
+  "resolutions": {
+    "@chromatic-com/playwright/storybook": "10.6.3",
+    "@solidjs/babel-plugin/parse5": "^8.1.1",
+    "jsdom/parse5": "^8.1.1",
+    "node-gyp/tar": "^8.0.0",
+    "storybook/esbuild": "^0.28.1"
+  }
 }
